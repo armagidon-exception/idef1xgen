@@ -15,7 +15,7 @@
   "keywords": [],
   "author": "",
   "private": true,
-  "license": "ISC",
+  "license": "GPL-3.0-or-later",
   "bugs": {
     "url": "https://github.com/armagidon-exception/idef1xgen/issues"
   },
