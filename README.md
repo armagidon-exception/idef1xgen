@@ -1,5 +1,7 @@
 # Idef1xGen
 
+![AI-assisted](https://img.shields.io/badge/AI--assisted-blue)
+
 Draws IDEF1X diagrams from plain text. Runs in the browser, exports SVG, needs
 no backend.
 
